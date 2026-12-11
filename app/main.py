@@ -14,3 +14,10 @@ def home():
         "message": "Welcome to SecureFlow",
         "status": "running"
     }
+
+@app.get("/health")
+def health():
+    return {
+        "status": "healthy",
+        "application": "SecureFlow"
+    }
